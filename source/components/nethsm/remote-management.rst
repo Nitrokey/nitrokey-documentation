@@ -20,7 +20,14 @@ Remote Management
 
          Back side of the server
 
-      Please refer to the official `PiKVM documentation <https://docs.pikvm.org/>`__ for setup and usage instructions.
+      Please refer to the official `PiKVM documentation <https://docs.pikvm.org/>`__ for the setup and configuration.
+      Below you see the recommended cabling for PiKVM with NetHSM 2.
+
+      .. figure:: ./images/nethsm2-pikvm-cabling.svg
+         :scale: 100
+         :alt: NetHSM 2 cabling with PiKVM
+
+         NetHSM 2 cabling with PiKVM
 
    .. tab:: NetHSM 1
       NetHSM 1 is equipped with a Baseboard Management Controller (BMC).
