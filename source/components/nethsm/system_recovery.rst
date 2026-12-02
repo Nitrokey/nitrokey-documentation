@@ -32,10 +32,13 @@ The system recovery can be performed as follows.
          .. important::
             Download the installer image of the same version which was installed at the time of corruption.
             A downgrade, or upgrade skipping versions, is not supported.
+
       2. Unpack the installer image.
+
       3. Write the installer image to a USB flash drive.
          For this you could use the graphical tool `balenaEtcher <https://etcher.balena.io/>`__. On Linux you could also use the command line tool `dd`.
          Ignore any warning that a partition table is missing.
+
       4. Connect the USB flash drive to a USB port on the NetHSM.
          NetHSM can boot from the USB ports on the front of the machine and the four vertical stacked ones on the back of the machine.
 
@@ -46,8 +49,11 @@ The system recovery can be performed as follows.
             Best results are achieved with drives that have smaller capacities and USB 2.0 interface.
 
       5. Optionally: Connect a keyboard and monitor with the NetHSM.
+
       6. Make sure the system is turned off, but connected to power.
+
       7. Turn the NetHSM on by pressing the power button on the front.
+
       8. Now the software is going to be installed. Wait for ca. one minute until the NetHSM shuts down.
          Optionally, if you have a monitor connected: When you see the boot menu, select *NetHSM automatic boot (USB or primary system)* in the first menu
          and then *NetHSM Software Installer* in the second menu.
@@ -63,10 +69,14 @@ The system recovery can be performed as follows.
          .. important::
             Download the installer image of the same version which was installed at the time of corruption.
             A downgrade, or upgrade skipping versions, is not supported.
+
       2. Unpack the installer image.
+
       3. Make sure the machine is turned off, but connected to power.
          If it's running turn it off by holding down the power button on the front of the machine.
+
       4. Follow the instructions in the chapter `Remote Manamgent <remote-management.html>`__ to access the BMC.
+
       5. Mount the downloaded installer image by clicking in the menu on the left on **FRU: Hermes CFL (with TPM) Nitrokey Config** followed by **Virtual media** in the submenu.
          In the middle open the tab **usb0**, and click the button **Attach media**.
 
@@ -85,6 +95,7 @@ The system recovery can be performed as follows.
             BMC menu to select USB image
 
       6. In the menu on the left select **FRU: Hermes CFL (with TPM) Nitrokey Config**, and then **Remote KVM**.
+
       7. In the middle click the **Open a floating Remote KVM window** button, in the top right corner of the VGA output box.
 
          .. figure:: ./images/system-recovery/bmc-kvm-console.png
@@ -94,7 +105,9 @@ The system recovery can be performed as follows.
 
          This window will show you the graphical output of the NetHSM installer.
          Keep this second window open together with the main window from the BMC.
+
       8. Change to the view **Overview** from the top of the menu on the left.
+
       9. In the box with the title **FRU: Hermes CFL (with TPM) Nitrokey Config**, select **On** from the drop-down menu next to **Power**.
          Confirm with the **Apply** button.
 
@@ -104,6 +117,7 @@ The system recovery can be performed as follows.
             BMC power up setting
 
          In the previously opened **Remote KVM** window you can now see the installation wizard.
+
       10. The KVM window now shows the boot dialog.
           Confirm the selection of **NetHSM automatic boot (USB or primary system)** with the **Enter** key.
 
@@ -139,6 +153,7 @@ The system recovery can be performed as follows.
              :alt: BMC menu to eject USB image
 
              BMC menu to eject USB image
+
       12. Turn on the NetHSM by pressing the power button on the front.
 
-The NetHSM Installer will install the system software and shutdown.
+You successfully performed a system recovery of the NetHSM.

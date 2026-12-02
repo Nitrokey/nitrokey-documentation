@@ -9,7 +9,9 @@ It's recommended to export a backup from the NetHSM before performing the update
 The system software update can be performed as follows.
 
 .. tabs::
+
    .. tab:: NetHSM 2
+
       1. Download the installer image ending with ``installer.img.zip`` from the provided private download page.
 
       2. Unpack the installer image.
@@ -69,13 +71,19 @@ The system software update can be performed as follows.
       9. Remove the USB flash drive from the NetHSM.
 
       10. Turn on the NetHSM by pressing the power button on the front.
+
    .. tab:: NetHSM 1
+
       1. Download the installer image ending with ``installer.img.zip`` from the provided private download page.
+
       2. Unpack the installer image.
+
       3. Make sure the system is turned off, but connected to power.
          If it's running shut it down.
-         Refer to chapter `Reboot and Shutdown <administration.html#reboot-and-shutdown>`__ to learn more
+         Refer to chapter `Reboot and Shutdown <administration.html#reboot-and-shutdown>`__ to learn more.
+
       4. Follow the instructions in chapter `Remote Management <remote-management.html>`__ to access the BMC.
+
       5. Mount the downloaded installer image by clicking in the menu on the left on **FRU: Hermes CFL (with TPM) Nitrokey Config** followed by **Virtual media** in the submenu.
          In the middle open the tab **usb0**, and click the button **Attach media**.
 
@@ -94,6 +102,7 @@ The system software update can be performed as follows.
             BMC menu to select USB image
 
       6. In the menu on the left select **FRU: Hermes CFL (with TPM) Nitrokey Config**, and then **Remote KVM**.
+
       7. In the middle click the **Open a floating Remote KVM window** button, in the top right corner of the VGA output box.
 
          .. figure:: ./images/system-recovery/bmc-kvm-console.png
@@ -105,6 +114,7 @@ The system software update can be performed as follows.
          Keep this second window open together with the main window from the BMC.
 
       8. Change to the view **Overview** from the top of the menu on the left.
+
       9. In the box with the title **FRU: Hermes CFL (with TPM) Nitrokey Config**, select **On** from the drop-down menu next to **Power**.
          Confirm with the **Apply** button.
 
@@ -114,6 +124,7 @@ The system software update can be performed as follows.
             BMC power up setting
 
          In the previously opened **Remote KVM** window you can now see the installation wizard.
+
       10. The KVM window now shows the boot dialog.
           The boot menu will default to perform the software update.
           This will take about 2 minutes.
@@ -142,6 +153,7 @@ The system software update can be performed as follows.
 
           Wait for the installer to finish the update.
           The machine will automatically shutdown when the update is completed.
+
       11. Unmount the installer image by clicking in the menu on the left on **FRU: Hermes CFL (with TPM) Nitrokey Config** followed by **Virtual media** in the submenu.
           In the middle open the tab **usb0**, and click the button **Eject**.
 
@@ -156,6 +168,7 @@ The system software update can be performed as follows.
              :alt: BMC menu to eject USB image
 
              BMC menu to eject USB image
+
       12. Turn on the NetHSM by pressing the power button on the front.
-      
+
 You successfully performed a system update of the NetHSM
