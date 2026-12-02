@@ -77,7 +77,7 @@ The system software update can be performed as follows.
          Refer to chapter `Reboot and Shutdown <administration.html#reboot-and-shutdown>`__ to learn more
       4. Follow the instructions in chapter `Remote Management <remote-management.html>`__ to access the BMC.
       5. Mount the downloaded installer image by clicking in the menu on the left on **FRU: Hermes CFL (with TPM) Nitrokey Config** followed by **Virtual media** in the submenu.
-         In the middle open the tab *usb0*, and click the button *Attach media*.
+         In the middle open the tab **usb0**, and click the button **Attach media**.
 
          .. figure:: ./images/system-recovery/bmc-usb-attach.png
             :alt: BMC menu to attach USB device

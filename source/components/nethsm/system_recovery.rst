@@ -67,25 +67,25 @@ The system recovery can be performed as follows.
       3. Make sure the machine is turned off, but connected to power.
          If it's running turn it off by holding down the power button on the front of the machine.
       4. Follow the instructions in the chapter `Remote Manamgent <remote-management.html>`__ to access the BMC.
-      5. Mount the downloaded installer image by clicking in the menu on the left on *FRU: Hermes CFL (with TPM) Nitrokey Config* followed by *Virtual media* in the submenu.
-         In the middle open the tab *usb0*, and click the button *Attach media*.
+      5. Mount the downloaded installer image by clicking in the menu on the left on **FRU: Hermes CFL (with TPM) Nitrokey Config** followed by **Virtual media** in the submenu.
+         In the middle open the tab **usb0**, and click the button **Attach media**.
 
          .. figure:: ./images/system-recovery/bmc-usb-attach.png
             :alt: BMC menu to attach USB device
 
             BMC menu to attach USB device
 
-         In the opening dialog choose *Stream local file via browser* as the *Transfer method*.
-         Click the button *Browse...* and choose the downloaded installer image.
-         Confirm the operation with the *Submit* button.
+         In the opening dialog choose **Stream local file via browser** as the **Transfer method**.
+         Click the button **Browse...** and choose the downloaded installer image.
+         Confirm the operation with the **Submit** button.
 
          .. figure:: ./images/system-recovery/bmc-usb-attach-image-selection.png
             :alt: BMC menu to select USB image
 
             BMC menu to select USB image
 
-      6. In the menu on the left select *FRU: Hermes CFL (with TPM) Nitrokey Config*, and then *Remote KVM*.
-      7. In the middle click the *Open a floating Remote KVM window* button, in the top right corner of the VGA output box.
+      6. In the menu on the left select **FRU: Hermes CFL (with TPM) Nitrokey Config**, and then **Remote KVM**.
+      7. In the middle click the **Open a floating Remote KVM window** button, in the top right corner of the VGA output box.
 
          .. figure:: ./images/system-recovery/bmc-kvm-console.png
             :alt: BMC KVM console view
@@ -94,25 +94,25 @@ The system recovery can be performed as follows.
 
          This window will show you the graphical output of the NetHSM installer.
          Keep this second window open together with the main window from the BMC.
-      8. Change to the view *Overview* from the top of the menu on the left.
-      9. In the box with the title *FRU: Hermes CFL (with TPM) Nitrokey Config*, select *On* from the drop-down menu next to *Power*.
-         Confirm with the *Apply* button.
+      8. Change to the view **Overview** from the top of the menu on the left.
+      9. In the box with the title **FRU: Hermes CFL (with TPM) Nitrokey Config**, select **On** from the drop-down menu next to **Power**.
+         Confirm with the **Apply** button.
 
          .. figure:: ./images/system-recovery/bmc-power-on.png
             :alt: BMC power up setting
 
             BMC power up setting
 
-         In the previously opened *Remote KVM* window you can now see the installation wizard.
-      11. The KVM window now shows the boot dialog.
-          Confirm the selection of ``NetHSM automatic boot (USB or primary system)`` with the *Enter* key.
+         In the previously opened **Remote KVM** window you can now see the installation wizard.
+      10. The KVM window now shows the boot dialog.
+          Confirm the selection of **NetHSM automatic boot (USB or primary system)** with the **Enter** key.
 
           .. figure:: ./images/system-recovery/bmc-kvm-system-software-boot-selection.png
              :alt: NetHSM boot selection in the BMC KVM console
 
              NetHSM boot selection in the BMC KVM console
 
-          In the following dialog confirm the selection of ``NetHSM Software Installer`` with the *Enter* key.
+          In the following dialog confirm the selection of **NetHSM Software Installer** with the **Enter** key.
 
           .. figure:: ./images/system-recovery/bmc-kvm-system-software-installation-selection.png
              :alt: NetHSM installer selection in the BMC KVM console
@@ -120,6 +120,6 @@ The system recovery can be performed as follows.
              NetHSM installer selection in the BMC KVM console
 
           .. warning::
-             Do NOT select ``NetHSM Factory Reset - DELETES ALL DATA!`` from the menu. This will unrecoverable wipe the data on the disk.
+             Do **NOT** select **NetHSM Factory Reset - DELETES ALL DATA!** from the menu. This will unrecoverable wipe the data on the disk.
 
 The NetHSM Installer will install the system software and shutdown.
