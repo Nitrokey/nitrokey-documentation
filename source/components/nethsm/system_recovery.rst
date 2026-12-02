@@ -27,7 +27,7 @@ The system recovery can be performed as follows.
 
    .. tab:: NetHSM 2
 
-      1. Download the installer image ending with *...installer.img.zip* from the provided private download page.
+      1. Download the installer image ending with ``installer.img.zip`` from the provided private download page.
 
          .. important::
             Download the installer image of the same version which was installed at the time of corruption.
