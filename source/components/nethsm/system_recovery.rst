@@ -63,9 +63,11 @@ The system recovery can be performed as follows.
          .. important::
             Download the installer image of the same version which was installed at the time of corruption.
             A downgrade, or upgrade skipping versions, is not supported.
-      2. Make sure the machine is turned off. If it's running hold down the power button on the front to turn it off.
-      3. Follow the instructions in the chapter `Remote Manamgent <remote-management.html>`__ to access the BMC.
-      4. Mount the downloaded installer image by clicking in the menu on the left on *FRU: Hermes CFL (with TPM) Nitrokey Config* followed by *Virtual media* in the submenu.
+      2. Unpack the installer image.
+      3. Make sure the machine is turned off, but connected to power.
+         If it's running turn it off by holding down the power button on the front of the machine.
+      4. Follow the instructions in the chapter `Remote Manamgent <remote-management.html>`__ to access the BMC.
+      5. Mount the downloaded installer image by clicking in the menu on the left on *FRU: Hermes CFL (with TPM) Nitrokey Config* followed by *Virtual media* in the submenu.
          In the middle open the tab *usb0*, and click the button *Attach media*.
 
          .. figure:: ./images/system-recovery/bmc-usb-attach.png
