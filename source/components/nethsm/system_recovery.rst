@@ -63,34 +63,9 @@ The system recovery can be performed as follows.
          .. important::
             Download the installer image of the same version which was installed at the time of corruption.
             A downgrade, or upgrade skipping versions, is not supported.
-      2. Make sure the system is turned off, but connected to power, and the power button on the back turned on.
-      3. Connect the BMC network port with a network cable.
-
-         See the image below to identify the BMC network port.
-
-         .. figure:: ./images/nethsm1-back-with-labels.svg
-            :scale: 100
-            :alt:
-
-            Back side of the server
-
-         Per default the BMC will wait for an address assignment with DHCP.
-         If DHCP is not available the link-local address can be determined with Nmap.
-         The command ``nmap <network-in-cidr-notation> -p 80 --open`` will return a list of hosts with open port 80.
-      4. Open the BMC website in a web browser, using the determined IP address from the previous step.
-         To login, the default credentials are username ``bmc_admin``, and password ``8mCU$3r0nE``.
-
-         .. important::
-            In case you encounter an unauthorized login error on the BMC web interface it can be three of the following issues.
-
-            1. Username or password wrong.
-            2. During factory reset the BMC generates a new TLS certificate.
-               Some web browsers fail with connection errors when the certificate changes while the same window stays open.
-               Close the web browser window and open a new one.
-            3. The BMC software sometimes shows the issue that it doesn't accept an older session cookie which are still in the cache of the web browser.
-               Clear the web browsers cache and try again.
-
-      5. Mount the downloaded installer image by clicking in the menu on the left on *FRU: Hermes CFL (with TPM) Nitrokey Config* followed by *Virtual media* in the submenu.
+      2. Make sure the machine is turned off. If it's running hold down the power button on the front to turn it off.
+      3. Follow the instructions in the chapter `Remote Manamgent <remote-management.html>`__ to access the BMC.
+      4. Mount the downloaded installer image by clicking in the menu on the left on *FRU: Hermes CFL (with TPM) Nitrokey Config* followed by *Virtual media* in the submenu.
          In the middle open the tab *usb0*, and click the button *Attach media*.
 
          .. figure:: ./images/system-recovery/bmc-usb-attach.png
