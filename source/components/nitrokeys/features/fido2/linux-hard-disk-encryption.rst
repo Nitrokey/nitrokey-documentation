@@ -38,7 +38,7 @@ Instructions
 
 1. Get the device-name of the LUKS partition
 
-    .. code-block:: bash
+    .. code-block:: console
 
         $ lsblk
 
@@ -46,7 +46,7 @@ Instructions
 
 2. Add a Nitrokey security key
 
-    .. code-block:: bash
+    .. code-block:: console
 
         $ sudo systemd-cryptenroll --fido2-device=auto <disk-device-name>
 
@@ -58,19 +58,19 @@ Instructions
 
     Edit the file "/etc/crypttab":
 
-    .. code-block:: bash
+    .. code-block:: console
 
         $ sudo editor /etc/crypttab
 
     Add the option "fido2-device=auto" into the fourth column:
 
-    .. code-block:: bash
+    .. code-block:: text
 
         <name: e.g. dm_crypt-0> <UUID> none luks,fido2-device=auto
 
 4. Update the initramfs
 
-    .. code-block:: bash
+    .. code-block:: console
 
         $ sudo update-initramfs -u
 
@@ -102,7 +102,7 @@ Once this setup is done, you should not use the (gnome) *disks* utility anymore
 to change the passphrase (not Nitrokey PIN). The proper way to do this is to call *cryptsetup*
 directly like this:
 
-    .. code-block:: bash
+    .. code-block:: console
 
         $ sudo cryptsetup luksChangeKey <disk-device-name>
 
@@ -112,7 +112,7 @@ Use Multiple Nitrokeys
 It is easy to use multiple FIDO2 Nitrokeys so that each of them is able to unlock the
 LUKS drive independently. Just add it like before:
 
-    .. code-block:: bash
+    .. code-block:: console
 
         $ sudo systemd-cryptenroll --fido2-device=auto <disk-device-name>
 
@@ -129,7 +129,7 @@ If you want to remove a Nitrokey e.g. because it got lost you will need to remov
 
 1. Delete all Nitrokeys
 
-    .. code-block:: bash
+    .. code-block:: console
 
         $ sudo systemd-cryptenroll --wipe-slot=fido2 <disk-device-name>
 
@@ -137,7 +137,7 @@ If you want to remove a Nitrokey e.g. because it got lost you will need to remov
 
     Just add the Nitrokeys again like before:
 
-    .. code-block:: bash
+    .. code-block:: console
 
         $ sudo systemd-cryptenroll --fido2-device=auto <disk-device-name>
 
