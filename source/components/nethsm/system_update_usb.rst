@@ -105,23 +105,16 @@ The system software update can be performed as follows.
          Keep this second window open together with the main window from the BMC.
 
       8. Change to the view **Overview** from the top of the menu on the left.
-      9. In the box **Override Boot Device**, select **USB_BMC-virtual_media** from the drop-down next to **Select a Boot Device**.
+      9. In the box with the title **FRU: Hermes CFL (with TPM) Nitrokey Config**, select **On** from the drop-down menu next to **Power**.
+         Confirm with the **Apply** button.
 
-         .. figure:: ./images/system-recovery/bmc-boot-device-override.png
-            :alt: BMC boot device setting
+         .. figure:: ./images/system-recovery/bmc-power-on.png
+            :alt: BMC power up setting
 
-            BMC boot device setting
+            BMC power up setting
 
-      10. In the box with the title **FRU: Hermes CFL (with TPM) Nitrokey Config**, select **On** from the drop-down menu next to **Power**.
-          Confirm with the **Apply** button.
-
-          .. figure:: ./images/system-recovery/bmc-power-on.png
-             :alt: BMC power up setting
-
-             BMC power up setting
-
-          In the previously opened **Remote KVM** window you can now see the installation wizard.
-      11. The KVM window now shows the boot dialog.
+         In the previously opened **Remote KVM** window you can now see the installation wizard.
+      10. The KVM window now shows the boot dialog.
           Confirm the selection of **NetHSM automatic boot (USB or primary system)** with the **Enter** key.
 
           .. figure:: ./images/system-recovery/bmc-kvm-system-software-boot-selection.png
