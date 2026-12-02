@@ -122,4 +122,23 @@ The system recovery can be performed as follows.
           .. warning::
              Do **NOT** select **NetHSM Factory Reset - DELETES ALL DATA!** from the menu. This will unrecoverable wipe the data on the disk.
 
+          Wait for the installer to finish the recovery.
+          The machine will automatically shutdown when the recovery is completed.
+
+      11. Unmount the installer image by clicking in the menu on the left on **FRU: Hermes CFL (with TPM) Nitrokey Config** followed by **Virtual media** in the submenu.
+          In the middle open the tab **usb0**, and click the button **Eject**.
+
+          .. figure:: ./images/system-recovery/bmc-usb-eject.png
+             :alt: BMC menu to eject USB device
+
+             BMC menu to eject USB device
+
+          In the opening dialog confirm the operation with the **Eject** button.
+
+          .. figure:: ./images/system-recovery/bmc-usb-eject-selection.png
+             :alt: BMC menu to eject USB image
+
+             BMC menu to eject USB image
+      12. Turn on the NetHSM by pressing the power button on the front.
+
 The NetHSM Installer will install the system software and shutdown.

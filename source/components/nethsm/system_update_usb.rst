@@ -115,22 +115,47 @@ The system software update can be performed as follows.
 
          In the previously opened **Remote KVM** window you can now see the installation wizard.
       10. The KVM window now shows the boot dialog.
-          Confirm the selection of **NetHSM automatic boot (USB or primary system)** with the **Enter** key.
+          The boot menu will default to perform the software update.
+          This will take about 2 minutes.
+          The machine will automatically shutdown after the update.
+
+          Alternatively you can select the entries in the boot menu manually.
+
+          In the first boot menu select **NetHSM automatic boot (USB or primary system)**.
+
 
           .. figure:: ./images/system-recovery/bmc-kvm-system-software-boot-selection.png
-             :alt: NetHSM boot selection in the BMC KVM console
+             :alt: NetHSM boot selection
 
-             NetHSM boot selection in the BMC KVM console
+             NetHSM boot selection
 
-          In the following dialog confirm the selection of **NetHSM Software Installer** with the **Enter** key.
+          In the second boot menu select **NetHSM Software Installer**.
 
           .. figure:: ./images/system-recovery/bmc-kvm-system-software-installation-selection.png
-             :alt: NetHSM installer selection in the BMC KVM console
+             :alt: NetHSM installer selection
 
-             NetHSM installer selection in the BMC KVM console
+             NetHSM installer selection
 
           .. warning::
              Do **NOT** select **NetHSM Factory Reset - DELETES ALL DATA!** from the menu.
              This will irrecoverably wipe the data on the disk.
 
-You successfully performed a system update of the NetHSM.
+          Wait for the installer to finish the update.
+          The machine will automatically shutdown when the update is completed.
+      11. Unmount the installer image by clicking in the menu on the left on **FRU: Hermes CFL (with TPM) Nitrokey Config** followed by **Virtual media** in the submenu.
+          In the middle open the tab **usb0**, and click the button **Eject**.
+
+          .. figure:: ./images/system-recovery/bmc-usb-eject.png
+             :alt: BMC menu to eject USB device
+
+             BMC menu to eject USB device
+
+          In the opening dialog confirm the operation with the **Eject** button.
+
+          .. figure:: ./images/system-recovery/bmc-usb-eject-selection.png
+             :alt: BMC menu to eject USB image
+
+             BMC menu to eject USB image
+      12. Turn on the NetHSM by pressing the power button on the front.
+      
+You successfully performed a system update of the NetHSM
