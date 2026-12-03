@@ -38,53 +38,53 @@ Instructions
 
 1. Get the device-name of the LUKS partition
 
-    .. code-block:: console
+.. code-block:: console
 
-        $ lsblk
+    $ lsblk
 
-    Get the partition with the "dm_crypt-0" in it. For example "/dev/nvme0n1p3".
+Get the partition with the "dm_crypt-0" in it. For example "/dev/nvme0n1p3".
 
 2. Add a Nitrokey security key
 
-    .. code-block:: console
+.. code-block:: console
 
-        $ sudo systemd-cryptenroll --fido2-device=auto <disk-device-name>
+    $ sudo systemd-cryptenroll --fido2-device=auto <disk-device-name>
 
-    .. note::
+.. note::
 
-        The Nitrokey must be plugged in, and only one should be plugged in.
+    The Nitrokey must be plugged in, and only one should be plugged in.
 
 3. Set the Nitrokey as default for disk unlock at startup
 
-    Edit the file "/etc/crypttab":
+Edit the file "/etc/crypttab":
 
-    .. code-block:: console
+.. code-block:: console
 
-        $ sudo editor /etc/crypttab
+    $ sudo editor /etc/crypttab
 
-    Add the option "fido2-device=auto" into the fourth column:
+Add the option "fido2-device=auto" into the fourth column:
 
-    .. code-block:: text
+.. code-block:: text
 
-        <name: e.g. dm_crypt-0> <UUID> none luks,fido2-device=auto
+    <name: e.g. dm_crypt-0> <UUID> none luks,fido2-device=auto
 
 4. Update the initramfs
 
-    .. code-block:: console
+.. code-block:: console
 
-        $ sudo update-initramfs -u
+    $ sudo update-initramfs -u
 
 Done!
 
 By now you must reboot, and you should be able to use your Nitrokey to unlock
 your encrypted drive.
 
-    .. note::
+.. note::
 
-        By now you will need your Nitrokey to unlock your disk at startup.
-        If you lose you Nitrokey you will need another PC or operating system to unlock the partition with your passphrase,
-        to recover you data or to add an new Nitrokey.
-        Because of that we recommending adding another Nitrokey as backup. For that see below.
+    By now you will need your Nitrokey to unlock your disk at startup.
+    If you lose you Nitrokey you will need another PC or operating system to unlock the partition with your passphrase,
+    to recover you data or to add an new Nitrokey.
+    Because of that we recommending adding another Nitrokey as backup. For that see below.
 
 Usage
 -----
@@ -102,9 +102,9 @@ Once this setup is done, you should not use the (gnome) *disks* utility anymore
 to change the passphrase (not Nitrokey PIN). The proper way to do this is to call *cryptsetup*
 directly like this:
 
-    .. code-block:: console
+.. code-block:: console
 
-        $ sudo cryptsetup luksChangeKey <disk-device-name>
+    $ sudo cryptsetup luksChangeKey <disk-device-name>
 
 Use Multiple Nitrokeys
 ^^^^^^^^^^^^^^^^^^^^^^
@@ -112,14 +112,14 @@ Use Multiple Nitrokeys
 It is easy to use multiple FIDO2 Nitrokeys so that each of them is able to unlock the
 LUKS drive independently. Just add it like before:
 
-    .. code-block:: console
+.. code-block:: console
 
-        $ sudo systemd-cryptenroll --fido2-device=auto <disk-device-name>
+    $ sudo systemd-cryptenroll --fido2-device=auto <disk-device-name>
 
-    .. note::
+.. note::
 
-        The Nitrokey must be plugged in, and only one should be plugged in.
-        Editing crypttab again is not required.
+    The Nitrokey must be plugged in, and only one should be plugged in.
+    Editing crypttab again is not required.
 
 
 Delete Nitrokeys
@@ -129,18 +129,18 @@ If you want to remove a Nitrokey e.g. because it got lost you will need to remov
 
 1. Delete all Nitrokeys
 
-    .. code-block:: console
+.. code-block:: console
 
-        $ sudo systemd-cryptenroll --wipe-slot=fido2 <disk-device-name>
+    $ sudo systemd-cryptenroll --wipe-slot=fido2 <disk-device-name>
 
 2. Add the Nitrokeys again
 
-    Just add the Nitrokeys again like before:
+Just add the Nitrokeys again like before:
 
-    .. code-block:: console
+.. code-block:: console
 
-        $ sudo systemd-cryptenroll --fido2-device=auto <disk-device-name>
+    $ sudo systemd-cryptenroll --fido2-device=auto <disk-device-name>
 
-    .. note::
+.. note::
 
-        The Nitrokey must be plugged in, and only one should be plugged in.
+    The Nitrokey must be plugged in, and only one should be plugged in.
