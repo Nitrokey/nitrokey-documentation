@@ -33,6 +33,8 @@ Remote Management
       NetHSM 1 is equipped with a Baseboard Management Controller (BMC).
       The BMC provides a web interface that is reachable over the BMC network port.
 
+      The NetHSM 1 needs to be connected to power, and the power button on the back must be turned on for the BMC to work.
+
       Please refer to the image below to identify the BMC network port.
 
       .. figure:: ./images/nethsm1-back-with-labels.svg
