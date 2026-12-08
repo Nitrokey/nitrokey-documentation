@@ -108,6 +108,65 @@ Nitrokey HSM FAQ
    | secp521k1         |     | ✓     |
    +-------------------+-----+-------+
 
+   The list below was read from a Nitrokey HSM 2 with the OpenSC PKCS#11 module.
+
+   .. note::
+      The column *Computed on* in the table below refers to where an operation runs.
+      The value *Card* means the operation runs on the HSM and *Host* means OpenSC computes it in software.
+
+   .. list-table::
+      :header-rows: 1
+      :widths: 34 22 16 28
+
+      * - Mechanism
+        - Operations
+        - Key sizes
+        - Computed on
+      * - ``RSA-PKCS-KEY-PAIR-GEN``
+        - generate key pair
+        - 1024-4096
+        - Card
+      * - ``RSA-X-509`` (raw RSA)
+        - sign, verify, decrypt
+        - 1024-4096
+        - Card
+      * - ``RSA-PKCS`` (v1.5 padding)
+        - sign, verify, decrypt
+        - 1024-4096
+        - Card
+      * - ``SHA1/256/384/512-RSA-PKCS``
+        - sign, verify
+        - 1024-4096
+        - Hash on host, rest on card
+      * - ``RSA-PKCS-PSS``
+        - sign, verify
+        - 1024-4096
+        - Card
+      * - ``SHA1/256/384/512-RSA-PKCS-PSS``
+        - sign, verify
+        - 1024-4096
+        - Hash on host, rest on card
+      * - ``RSA-PKCS-OAEP``
+        - decrypt
+        - 1024-4096
+        - Card
+      * - ``ECDSA-KEY-PAIR-GEN``
+        - generate key pair
+        - 192-521
+        - Card
+      * - ``ECDSA``, ``ECDSA-SHA1/224/256/384/512``
+        - sign, verify
+        - 192-521
+        - Card (``ECDSA-SHA*``: hash on host)
+      * - ``ECDH1-DERIVE``, ``ECDH1-COFACTOR-DERIVE``
+        - key agreement
+        - 192-521
+        - Card
+      * - ``SHA-1``, ``SHA-224``/``256``/``384``/``512``, ``MD5``, ``RIPEMD160``, ``GOSTR3411``
+        - digest
+        - n/a
+        - Host
+
 .. faq:: How can I use the True Random Number Generator (TRNG) of the Nitrokey HSM for my applications?
 
    Nitrokey HSM can be used with `Botan`_ and `TokenTools`_ by using OpenSC as a PKCS#11 driver.
