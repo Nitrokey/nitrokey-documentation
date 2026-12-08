@@ -14,3 +14,4 @@ FIDO2
     SSH Keys <ssh>
     Nitrokey Provisioning for Entra ID <provision-entra>
     Authenticity Verification <authenticity>
+    Full-Disk Encryption with cryptsetup/LUKS <linux-hard-disk-encryption>
