@@ -151,3 +151,10 @@ Nitrokey 3 FAQ
 
    You can find certificates used for the Nitrokey 3 `here <https://www.github.com/Nitrokey/nitrokey-3-firmware/tree/main/utils/certificates#nitrokey-certificates>`__.
 
+.. faq:: What is the status of post-quantum cryptography (PQC) support on the Nitrokey 3?
+
+   We are working on adding support for PQC to the Nitrokey 3 and Nitrokey Passkey as soon as possible but we cannot give an ETA yet.
+   Many of the relevant smartcard and authenticator standards don’t support PQC yet.
+   Also, the secure element used on the Nitrokey 3 does not support PQC so it has to be implemented in the firmware.
+   The first planned PQC feature is ML-DSA support for FIDO2.
+   See the `GitHub issue for PQC support <https://github.com/Nitrokey/nitrokey-3-firmware/issues/743>`__ for more detailed information and updates.
